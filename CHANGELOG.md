@@ -2,10 +2,6 @@
 
 ## [Unreleased]
 
-### Changed
-
-- **Internal** The Slack notice for each published version (release and beta) now comes from the organization reusable workflow, so the repo no longer keeps its own notification scripts and webhook secret [ATR-3161](https://janiscommerce.atlassian.net/browse/ATR-3161)
-
 ## [1.5.0] - 2026-08-27
 
 ### Added
